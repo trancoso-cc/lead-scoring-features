@@ -1,0 +1,29 @@
+[project]
+name = "lead-scoring-features"
+version = "0.1.0"
+description = "Feature engineering pipeline for the Lead Scoring Engine — extracts and transforms CRM warehouse lead data into the feature table consumed by lead-scoring-model."
+requires-python = ">=3.10"
+authors = [{ name = "trancoso-cc Data Platform" }]
+dependencies = [
+  "pandas>=2.0",
+  "scikit-learn>=1.3",
+  "pydantic>=2.5",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.3",
+]
+
+[project.urls]
+"Training repo" = "https://github.com/trancoso-cc/lead-scoring-model"
+"Serving repo" = "https://github.com/trancoso-cc/lead-scoring-api"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
